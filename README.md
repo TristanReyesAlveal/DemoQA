@@ -56,6 +56,22 @@ npx cypress run --browser firefox
 
 ## Test Coverage
 
+### API (PokéAPI)
+
+#### Berry endpoint
+- Validate response using valid ID (200)
+- Validate response using valid name (200)
+- Validate error handling for invalid ID (404)
+- Validate error handling for invalid name (404)
+
+#### Berry Flavor endpoint
+- Validate response using valid name (200)
+
+#### Business Logic
+- Retrieve all "spicy" berries
+- Identify berry with highest potency
+- Validate selected berry via `/berry/{name}` endpoint
+
 ### UI (IMDb)
 - Search and navigation flows
 - Menu interactions
