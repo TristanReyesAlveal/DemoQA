@@ -3,15 +3,20 @@ import SearchResultsPage from "../../pages/SearchResultsPage";
 import ActorPage from "../../pages/ActorPage";
 
 describe("IMDb Search Flow", () => {
-  it("should search upcoming movies for specific actor", () => {
+
+  it("IMDB-UI-001 - should search upcoming movies for specific actor", () => {
+
+  cy.fixture('testData').then((data) => {
 
     HomePage.visit();
-    HomePage.searchActor("Nicolas Cage");
+    HomePage.searchBar(data.actorName);
 
     SearchResultsPage.openFirstResult();
 
     ActorPage.unfoldUpcomingMovies();
     ActorPage.selectCompletedMovie();
   });
+
+});
   
 });

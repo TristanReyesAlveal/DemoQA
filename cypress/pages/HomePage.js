@@ -5,8 +5,8 @@ class HomePage {
     cy.get('.searchform__inputContainer').should('be.visible');
   }
 
-  searchActor(actorName) {
-    cy.get('.searchform__inputContainer').type(actorName);
+  searchBar(element) {
+    cy.get('.searchform__inputContainer').type(element);
     cy.get('button[type="submit"]').click();
   }
 
