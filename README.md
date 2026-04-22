@@ -115,6 +115,7 @@ npx cypress run --browser firefox
 
 - IMDB-UI-001 - should search upcoming movies for specific actor
 - IMDB-UI-002 - should rate a movie
+- IMDB-UI-003 -  should navigate shows and open specific photo
 - Poke-API-001 - should return berry data with valid id
 - Poke-API-002 - should return berry data with valid name
 - Poke-API-003 - should return error with invalid id

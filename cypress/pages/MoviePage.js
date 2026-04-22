@@ -15,6 +15,10 @@ class MoviePage {
       .click({ force: true })
   }
 
+  goToPhotos() {
+    cy.get('a[data-testid*="hero__photo-link"]').click();
+  }
+
 }
 
 export default new MoviePage();
